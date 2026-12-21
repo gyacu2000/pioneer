@@ -6,11 +6,11 @@ A Claude plugin that creates a spaced repetition study plan, schedules it on you
 ## Quick start
 **1. [Download the plugin](https://github.com/gyacu2000/pioneer/raw/main/pioneer-v0.1-beta.plugin)**
 
-**2. In Claude, drag and drop into a new chat**
+**2. In Claude, navigate on the left sidebar to Plugins -> Add -> Upload Pluign**
 
-**3. Connect Google Calendar and Google Sheets**
+**3. Start a new chat and type: "Set up Pioneer"**
 
-**4. Start a new chat and type: "Set up Pioneer"**
+**4. Follow the prompts to connect Google Calendar and Google Sheets**
 
 **5. Start studying**
 

@@ -4,7 +4,7 @@ A Claude plugin that creates a spaced repetition study plan, schedules it on you
 > In active development. Click **Watch -> Custom -> Releases** on this repo to get notified of updates.
 
 ## Quick start
-**1. [Download the plugin](https://github.com/gyacu2000/pioneer/raw/main/pioneer-v0.1.plugin)**
+**1. [Download the plugin](https://github.com/gyacu2000/pioneer/raw/main/pioneer-v0.1-beta.plugin)**
 
 **2. In Claude, drag and drop into a new chat**
 
